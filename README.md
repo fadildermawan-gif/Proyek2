@@ -1,5 +1,6 @@
 # Proyek 2 Algoritma dan Struktur Data - Sistem Rekomendasi Pengambilan Mata Kuliah
 
+Nama Anggota kelompok : Fadil Dermawan_255150207111007
 Program menampilkan daftar mata kuliah (MK) wajib yang **bisa** diambil di semester berikutnya
 beserta daftar MK yang **belum bisa** diambil lengkap dengan alasannya.
 
